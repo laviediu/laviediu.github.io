@@ -1,0 +1,18 @@
+title: du savoir
+description: >- 
+  à la sagesse
+baseurl: "/"
+url: "https://laviediu.github.io" 
+github_username:  laviediu
+
+markdown: kramdown
+
+plugins:
+  - jekyll-paginate
+
+paginate: 5
+paginate_path: "/page/:num/"
+hide_credits: true
+hide_search: true
+future: true
+

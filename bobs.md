@@ -1,0 +1,23 @@
+---
+layout: post
+title: Bobs
+author: "iu"
+---
+
+
+she can be poetic, sometimes.
+<br>
+<br>
+<br>
+[Almost 27](https://laviediu.github.io/bobs/2026/08/30/almost-27.html)
+<br>
+<br>
+[Tokyo](https://laviediu.github.io/bobs/2026/04/23/tokyo.html)
+<br>
+<br>
+[pulang ke rumah](https://laviediu.github.io/bobs/2025/08/09/pulang-ke-rumah.html)
+<br>
+<br>
+[Admiral Black Star](https://laviediu.github.io/bobs/2025/05/02/admiral-black-star.html)
+<br>
+<br>
