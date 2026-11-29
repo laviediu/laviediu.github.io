@@ -8,7 +8,7 @@ author: iu
 things she found on the way home.<br>
 <br>
 <br>
-[Toh boy, oh boy](https://laviediu.github.io/bits/2026/11/28/fresh-start.html)
+[the dog days are done](https://laviediu.github.io/bits/2026/11/28/fresh-start.html)
 <br>
 <br>
 [The Wild Robot](https://laviediu.github.io/bits/2026/07/24/the-wild-robot.html)
