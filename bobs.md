@@ -9,6 +9,9 @@ she can be poetic, sometimes.
 <br>
 <br>
 <br>
+[exhumed](https://laviediu.github.io/bobs/2026/12/06/exhumed.html)
+<br>
+<br>
 [Almost 27](https://laviediu.github.io/bobs/2026/08/30/almost-27.html)
 <br>
 <br>
