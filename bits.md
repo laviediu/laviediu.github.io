@@ -8,6 +8,9 @@ author: iu
 things she found on the way home.<br>
 <br>
 <br>
+[in your shoes](https://laviediu.github.io/bits/2026/12/08/in-your-shoes.html)
+<br>
+<br>
 [flower wraps](https://laviediu.github.io/bits/2026/12/05/flower-wraps.html)
 <br>
 <br>
