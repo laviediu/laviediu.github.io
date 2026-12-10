@@ -9,10 +9,16 @@ she can be poetic, sometimes.
 <br>
 <br>
 <br>
+[chocolate overdose](https://laviediu.github.io/bobs/2026/12/11/chocolate-overdose.html)
+<br>
+<br>
 [exhumed](https://laviediu.github.io/bobs/2026/12/06/exhumed.html)
 <br>
 <br>
 [Almost 27](https://laviediu.github.io/bobs/2026/08/30/almost-27.html)
+<br>
+<br>
+[dusty floor](https://laviediu.github.io/bobs/2026/07/30/dusty-floor.html)
 <br>
 <br>
 [Tokyo](https://laviediu.github.io/bobs/2026/04/23/tokyo.html)

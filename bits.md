@@ -17,6 +17,9 @@ things she found on the way home.<br>
 [accidental fan meeting](https://laviediu.github.io/bits/2026/12/02/accidental-fan-meeting.html)
 <br>
 <br>
+[Rebab melody](https://laviediu.github.io/bits/2026/11/01/rebab-melody.html)
+<br>
+<br>
 [The Wild Robot](https://laviediu.github.io/bits/2026/07/24/the-wild-robot.html)
 <br>
 <br>
@@ -42,6 +45,9 @@ things she found on the way home.<br>
 <br>
 <br>
 [Winning](https://laviediu.github.io/bits/2025/08/23/winning.html)
+<br>
+<br>
+[no time to grief](https://laviediu.github.io/bits/2025/06/29/no-time-to-grief.html)
 <br>
 <br>
 [new old home](https://laviediu.github.io/bits/2025/05/29/new-old-home.html)
