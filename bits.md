@@ -53,3 +53,6 @@ things she found on the way home.<br>
 [new old home](https://laviediu.github.io/bits/2025/05/29/new-old-home.html)
 <br>
 <br>
+[the people we miss](https://laviediu.github.io/bits/2025/01/07/people-we-miss.html)
+<br>
+<br>

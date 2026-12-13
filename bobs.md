@@ -27,6 +27,9 @@ she can be poetic, sometimes.
 [pulang ke rumah](https://laviediu.github.io/bobs/2025/08/09/pulang-ke-rumah.html)
 <br>
 <br>
+[time swing park](https://laviediu.github.io/bobs/2025/05/05/time-swing-park.html)
+<br>
+<br>
 [Admiral Black Star](https://laviediu.github.io/bobs/2025/05/02/admiral-black-star.html)
 <br>
 <br>
