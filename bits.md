@@ -8,6 +8,9 @@ author: iu
 things she found on the way home.<br>
 <br>
 <br>
+[The Commonwealth Marathon](https://laviediu.github.io/bits/2026/12/19/commonwealth-marathon.html)
+<br>
+<br>
 [in your shoes](https://laviediu.github.io/bits/2026/12/08/in-your-shoes.html)
 <br>
 <br>
@@ -48,6 +51,9 @@ things she found on the way home.<br>
 <br>
 <br>
 [no time to grief](https://laviediu.github.io/bits/2025/06/29/no-time-to-grief.html)
+<br>
+<br>
+[Letter to My Younger Self](https://laviediu.github.io/bits/2025/06/21/letter-to-my-younger-self.html)
 <br>
 <br>
 [new old home](https://laviediu.github.io/bits/2025/05/29/new-old-home.html)
